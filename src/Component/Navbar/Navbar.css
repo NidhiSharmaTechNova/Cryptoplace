@@ -13,7 +13,7 @@
 .navbar-links ul li{
    list-style: none;
 }
-.navbar-links ul li a{
+.navbar-links ul li {
     color: rgb(221, 218, 218);
     text-decoration: none;
     padding: 15px;
